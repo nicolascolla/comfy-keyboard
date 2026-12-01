@@ -41,4 +41,4 @@ $ bash restore.sh
 
 ### [N-O-W-A-R-R-A-N-T-Y RANT]
 
-Consider this to be **experimental and highly unstable**. Your system is normally in read-only mode. This script remounts your filesystem as read-write and modifies some files. **It could break anytime soon**. Back up your data regularly and assume you might have to ssh into your device (or worse) to fix your stuff in the future (you listened to me and enabled ssh, right? Right?).
+Consider this to be **experimental and highly unstable**. Your system is normally in read-only mode. The older versions of this script remount your filesystem as read-write and modify some files. **It could break anytime soon**. Back up your data regularly and assume you might have to ssh into your device (or worse) to fix your stuff in the future (you listened to me and enabled ssh, right? Right?).
